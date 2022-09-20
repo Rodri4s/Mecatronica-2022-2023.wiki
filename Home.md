@@ -6,3 +6,4 @@ Esto es una prueba
 
 Este texto está en **negrita**
 
+![](https://raw.githubusercontent.com/Rodri4s/Mecatronica-2022-2023/main/logo-tec.jpeg)
