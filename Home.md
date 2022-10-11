@@ -6,4 +6,5 @@ Soy estudiante internacional del Tecnológico de Monterrey, Méxcio.
 Soy proveniente de Guatemala  
 
 ## Bitácora
+A continuación se presenta mi bitácora de la clase:
 
